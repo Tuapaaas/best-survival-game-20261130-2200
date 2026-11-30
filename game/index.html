@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Vale — a survival game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #1c140c;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: #1c140c;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 800px;
+    max-width: 100vw;
+    max-height: 100vh;
+    image-rendering: auto;
+    cursor: crosshair;
+    border: 3px solid #451a03;
+    box-sizing: border-box;
+    background: #5d8a4a;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
